@@ -30,6 +30,7 @@ By completing this project, I practiced and demonstrated:
 
 ## Project Structure
 
+```
 odin-recipes/
 ├── index.html
 ├── README.md
@@ -37,7 +38,7 @@ odin-recipes/
     ├── recipe-one.html
     ├── recipe-two.html
     └── recipe-three.html
-
+```
 ## Reflection
 
 This project helped me get comfortable writing HTML by hand and thinking about how pages link together. The biggest takeaway was how much structure matters before styling — getting the headings, lists, and links right first makes everything else easier later.
